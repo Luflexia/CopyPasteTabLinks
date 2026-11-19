@@ -1,5 +1,8 @@
 # Changelog
 
+1.5.1
+- Updated the extension icon.
+
 1.5
 - Interface language selector in the Options header, as in Workspaces and Highlight Opened Tabs: Auto (browser language) or any of the 19 languages. The chosen language is applied to the Options page, the tab context menu and the confirmation window, without restarting Firefox.
 - Live example under the copy settings that shows exactly what will be copied, built with the same formatter the context menu uses.
