@@ -1,5 +1,8 @@
 # Changelog
 
+1.5.5
+- Added a localized icon licenses footer in Settings.
+
 1.5.4
 - Improved icon contrast and standardized the checkboxes in Settings.
 
