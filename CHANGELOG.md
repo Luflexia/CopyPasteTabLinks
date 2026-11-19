@@ -1,5 +1,8 @@
 # Changelog
 
+1.5.2
+- Updated the Telegram contact and added a 128 px icon for Firefox Add-ons Manager.
+
 1.5.1
 - Updated the extension icon.
 
