@@ -1,5 +1,11 @@
 # Changelog
 
+1.5.4
+- Improved icon contrast and standardized the checkboxes in Settings.
+
+1.5.3
+- Refreshed the GitHub and Patreon icons in Settings.
+
 1.5.2
 - Updated the Telegram contact and added a 128 px icon for Firefox Add-ons Manager.
 

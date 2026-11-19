@@ -161,7 +161,19 @@
             pointer-events: none;
         }
         #status-msg.success { background: rgba(20, 30, 20, 0.95); color: #4caf50; border: 1px solid #4caf50; opacity: 1; }
-    </style>
+
+        img[src$="/github-64.png"], img[src$="/patreon-128-140.png"] {
+            filter: brightness(0) invert(1);
+        }
+
+        input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            flex: 0 0 18px;
+            accent-color: #ff9400;
+            cursor: pointer;
+        }
+</style>
 </head>
 <body>
     <div class="page-header">
