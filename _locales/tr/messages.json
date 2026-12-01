@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Simge lisansları"},
+  "iconPickerLicenses": {
+    "message": "Simge lisansları"
+  },
   "extensionName": {
     "message": "Copy Paste Tab Links"
   },
@@ -134,5 +136,14 @@
   },
   "confirmCancel": {
     "message": "İptal"
+  },
+  "reviewBannerTitle": {
+    "message": "Copy Paste Tab Links hoşunuza gitti mi?"
+  },
+  "reviewBannerDesc": {
+    "message": "Lütfen Firefox Add-ons üzerinde bir yorum bırakın. Bu, eklentinin gelişmesine çok yardımcı olur."
+  },
+  "reviewBannerButton": {
+    "message": "Yorum yaz"
   }
 }

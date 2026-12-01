@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Giấy phép biểu tượng"},
+  "iconPickerLicenses": {
+    "message": "Giấy phép biểu tượng"
+  },
   "extensionName": {
     "message": "Copy Paste Tab Links"
   },
@@ -134,5 +136,14 @@
   },
   "confirmCancel": {
     "message": "Hủy"
+  },
+  "reviewBannerTitle": {
+    "message": "Bạn thích Copy Paste Tab Links?"
+  },
+  "reviewBannerDesc": {
+    "message": "Hãy để lại đánh giá trên Firefox Add-ons. Điều đó giúp tiện ích phát triển rất nhiều."
+  },
+  "reviewBannerButton": {
+    "message": "Viết đánh giá"
   }
 }

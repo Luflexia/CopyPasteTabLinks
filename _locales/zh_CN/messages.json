@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"图标许可证"},
+  "iconPickerLicenses": {
+    "message": "图标许可证"
+  },
   "extensionName": {
     "message": "Copy Paste Tab Links"
   },
@@ -134,5 +136,14 @@
   },
   "confirmCancel": {
     "message": "取消"
+  },
+  "reviewBannerTitle": {
+    "message": "喜欢 Copy Paste Tab Links 吗？"
+  },
+  "reviewBannerDesc": {
+    "message": "欢迎在 Firefox Add-ons 上留下评价，这能大大帮助扩展的持续改进。"
+  },
+  "reviewBannerButton": {
+    "message": "撰写评价"
   }
 }

@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Lisensi ikon"},
+  "iconPickerLicenses": {
+    "message": "Lisensi ikon"
+  },
   "extensionName": {
     "message": "Copy Paste Tab Links"
   },
@@ -134,5 +136,14 @@
   },
   "confirmCancel": {
     "message": "Batal"
+  },
+  "reviewBannerTitle": {
+    "message": "Suka dengan Copy Paste Tab Links?"
+  },
+  "reviewBannerDesc": {
+    "message": "Silakan tulis ulasan di Firefox Add-ons. Ini sangat membantu pengembangan ekstensi."
+  },
+  "reviewBannerButton": {
+    "message": "Tulis ulasan"
   }
 }

@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Лицензии значков"},
+  "iconPickerLicenses": {
+    "message": "Лицензии значков"
+  },
   "extensionName": {
     "message": "Copy Paste Tab Links"
   },
@@ -134,5 +136,14 @@
   },
   "confirmCancel": {
     "message": "Отмена"
+  },
+  "reviewBannerTitle": {
+    "message": "Нравится Copy Paste Tab Links?"
+  },
+  "reviewBannerDesc": {
+    "message": "Пожалуйста, оставьте отзыв на Firefox Add-ons. Это очень помогает развитию расширения."
+  },
+  "reviewBannerButton": {
+    "message": "Оставить отзыв"
   }
 }

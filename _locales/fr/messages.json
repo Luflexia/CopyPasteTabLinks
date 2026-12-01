@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Licences des icônes"},
+  "iconPickerLicenses": {
+    "message": "Licences des icônes"
+  },
   "extensionName": {
     "message": "Copy Paste Tab Links"
   },
@@ -134,5 +136,14 @@
   },
   "confirmCancel": {
     "message": "Annuler"
+  },
+  "reviewBannerTitle": {
+    "message": "Vous aimez Copy Paste Tab Links ?"
+  },
+  "reviewBannerDesc": {
+    "message": "Laissez un avis sur Firefox Add-ons. Cela aide vraiment l'extension à grandir."
+  },
+  "reviewBannerButton": {
+    "message": "Laisser un avis"
   }
 }

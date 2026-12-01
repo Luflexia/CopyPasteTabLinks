@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Ліцензії значків"},
+  "iconPickerLicenses": {
+    "message": "Ліцензії значків"
+  },
   "extensionName": {
     "message": "Copy Paste Tab Links"
   },
@@ -134,5 +136,14 @@
   },
   "confirmCancel": {
     "message": "Скасувати"
+  },
+  "reviewBannerTitle": {
+    "message": "Подобається Copy Paste Tab Links?"
+  },
+  "reviewBannerDesc": {
+    "message": "Будь ласка, залиште відгук на Firefox Add-ons. Це дуже допомагає розвитку розширення."
+  },
+  "reviewBannerButton": {
+    "message": "Залишити відгук"
   }
 }
